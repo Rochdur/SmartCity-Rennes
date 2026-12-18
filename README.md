@@ -1,21 +1,3 @@
-Concept : créer une représentation numérique d'une ville permettant de simuler, d'analyser et d'anticiper différents phénomènes grâce aux données et à l'intelligence artificielle.
-
-Le 13 avril 2026, dans le cadre de France 2030, un investissement de 25 millions d'euros a été annoncé pour développer les jumeaux numériques des territoires français, avec l'IGN, le Cerema et Inria. 
-IGN+1
-
-
-Applications concrètes :
-- Prédire les embouteillages.
-- Anticiper les risques d'inondation.
-- Optimiser la consommation énergétique.
-- Améliorer les réseaux de transports publics.
-- Simuler les conséquences de nouveaux aménagements urbains.
-Problématique de veille : Comment les jumeaux numériques associés à l'intelligence artificielle peuvent-ils transformer la gestion des villes et la prise de décision publique ?
-
-Technologies : Python, Machine Learning, SIG, QGIS, IoT, Big Data et visualisation 3D.
-
-
-
 # Proposition de projet d'innovation technologique
 
 ## Smart City : conception d'un jumeau numérique intelligent pour l'optimisation du trafic routier à Rennes
